@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - LinguaConnect</title>
+
+    <link rel="stylesheet" href="../cssFile/globalStyles.css">
+
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <nav>
+
+        <a href="../index.html" class="logo">
+            LinguaConnect
+        </a>
+
+        <ul>
+
+            <li><a href="../index.html">Home</a></li>
+
+            <li><a href="services.html">Courses</a></li>
+
+            <li><a href="dashboard.html">Dashboard</a></li>
+
+            <li><a href="login.html">Login</a></li>
+
+            <li>
+
+                <a href="signup.html">
+
+                    <button class="sm-button">
+                        Sign Up
+                    </button>
+
+                </a>
+
+            </li>
+
+            <li>
+
+                <button id="theme-toggle" class="sm-button border-button">
+                    Toggle Theme
+                </button>
+
+            </li>
+
+        </ul>
+
+        <button class="menu-toggle">
+            ☰
+        </button>
+
+    </nav>
+
+    <!-- Dashboard -->
+
+    <div class="page">
+
+        <h1>Student Dashboard</h1>
+
+        <p class="dashboard-text">
+            Manage your courses and learning activities.
+        </p>
+
+        <!-- Dashboard Cards -->
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card">
+
+                <h2>View All Courses</h2>
+
+                <p>Check all available courses.</p>
+
+                <button class="sm-button">
+                    View
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>Add New Course</h2>
+
+                <p>Insert new courses.</p>
+
+                <button class="sm-button">
+                    Add
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>Update Course</h2>
+
+                <p>Edit course information.</p>
+
+                <button class="sm-button">
+                    Update
+                </button>
+
+            </div>
+
+            <div class="dashboard-card">
+
+                <h2>Delete Course</h2>
+
+                <p>Remove unwanted courses.</p>
+
+                <button class="sm-button border-button">
+                    Delete
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Search Section -->
+
+        <div class="search-section">
+
+            <input
+                type="text"
+                placeholder="Search Courses"
+                class="search-input"
+            >
+
+            <select class="search-select">
+
+                <option>Beginner</option>
+
+                <option>Intermediate</option>
+
+                <option>Advanced</option>
+
+            </select>
+
+            <button class="sm-button">
+                Search
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+
+        <div class="stats-container">
+
+            <div class="stats-box">
+
+                <h2>120</h2>
+
+                <p>Total Students</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>35</h2>
+
+                <p>Courses Available</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>87%</h2>
+
+                <p>Completion Rate</p>
+
+            </div>
+
+            <div class="stats-box">
+
+                <h2>15</h2>
+
+                <p>New Registrations</p>
+
+            </div>
+
+        </div>
+
+        <!-- Progress Table -->
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Course</th>
+
+                        <th>Level</th>
+
+                        <th>Progress</th>
+
+                        <th>Last Activity</th>
+
+                        <th>Action</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Spanish for Beginners</td>
+
+                        <td>A1</td>
+
+                        <td>
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill progress-75"></div>
+
+                            </div>
+
+                            <span class="progress-text">
+                                75% Complete
+                            </span>
+
+                        </td>
+
+                        <td>2 hours ago</td>
+
+                        <td>
+
+                            <button class="sm-button">
+                                Continue
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Conversational French</td>
+
+                        <td>B1</td>
+
+                        <td>
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill progress-40"></div>
+
+                            </div>
+
+                            <span class="progress-text">
+                                40% Complete
+                            </span>
+
+                        </td>
+
+                        <td>1 day ago</td>
+
+                        <td>
+
+                            <button class="sm-button">
+                                Continue
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Japanese Hiragana</td>
+
+                        <td>A1</td>
+
+                        <td>
+
+                            <div class="progress-bar">
+
+                                <div class="progress-fill progress-100"></div>
+
+                            </div>
+
+                            <span class="progress-text">
+                                100% Complete
+                            </span>
+
+                        </td>
+
+                        <td>1 week ago</td>
+
+                        <td>
+
+                            <button class="sm-button border-button">
+                                Review
+                            </button>
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <!-- Cart View -->
+
+        <div class="cart-box">
+
+            <h2>Your Learning Cart</h2>
+
+            <p>
+                3 Courses Added
+            </p>
+
+            <button class="sm-button">
+                View Cart
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+
+                <h2>LinguaConnect</h2>
+
+                <p>
+                    Your journey to fluency starts here.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h2>Quick Links</h2>
+
+                <a href="../index.html">Home</a>
+
+                <a href="services.html">Courses</a>
+
+                <a href="dashboard.html">Dashboard</a>
+
+            </div>
+
+        </div>
+
+        <p>
+            &copy; 2026 LinguaConnect. All rights reserved.
+        </p>
+
+    </footer>
+
+    <script src="../jsFile/jsFunctions.js"></script>
+
+</body>
+
+</html>
